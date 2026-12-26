@@ -37,7 +37,7 @@ It’s designed for a modern and balanced look across terminals, whether opaque 
 
 2. Add the plugin line:
    ```bash
-   set -g @plugin 'briantarqui/vanzi-tmux-theme'
+   set -g @plugin 'tarquibrian/vanzi'
    ```
 
 3. Save and reload tmux:
